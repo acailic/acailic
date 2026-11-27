@@ -32,6 +32,8 @@
 - 🇷🇸 **[serbian-data-mcp](https://github.com/acailic/serbian-data-mcp)** — MCP server for accessing the Serbian open data portal (data.gov.rs) with built-in visualization, storytelling, and analytics
 - 🎙️ **[SayItErmano](https://github.com/acailic/SayItErmano)** — Linux dictation app (unofficial FluidVoice port) using on-device Whisper transcription with optional AI-powered text refinement
 - 📄 **[paper-implementer](https://github.com/acailic/paper-implementer)** — autonomous agent that reads, breaks down & re-implements the most-cited ML papers (paperswithcode / Hugging Face Daily Papers)
+- 🎓 **[ai-engineer-path](https://github.com/acailic/ai-engineer-path)**: A free, self-paced AI engineering course built from open university courses (Berkeley, CMU, MIT, Stanford).
+- 🗺️ **[serbiaciv](https://github.com/acailic/serbiaciv)**: Serbia as a Civilization-style map, inspired by Karpathy's usaciv. [Live demo](https://acailic.github.io/serbiaciv)
 
 ---
 
